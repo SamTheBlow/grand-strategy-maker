@@ -49,10 +49,8 @@ const _INTERFACE_SCENES: Dictionary[InterfaceNavigator.Type, PackedScene] = {
 		preload("uid://exhe7mpnu7w1"),
 	InterfaceNavigator.Type.TURN_SYSTEM:
 		preload("uid://bgcrykgs0vh3o"),
-	InterfaceNavigator.Type.WORLD_LIMITS:
+	InterfaceNavigator.Type.WORLD_SETTINGS:
 		preload("uid://cyspbdausxgwr"),
-	InterfaceNavigator.Type.BACKGROUND_COLOR:
-		preload("uid://bb53mhx3u8ho8"),
 	InterfaceNavigator.Type.DECORATION_LIST:
 		preload("uid://bql3bs1c3rgo3"),
 	InterfaceNavigator.Type.DECORATION_EDIT:

@@ -1,14 +1,16 @@
-class_name InterfaceWorldLimits
+class_name InterfaceWorldSettings
 extends AppEditorInterface
 
 
 func _ready() -> void:
-	var world_limits: WorldLimits = project.game.world.limits()
+	var world: GameWorld = project.game.world
+	var world_limits: WorldLimits = world.limits()
 
-	var item_mode := ItemBool.new()
-	item_mode.text = "Custom world limits"
-	item_mode.value = world_limits.is_custom_limits_enabled()
-	item_mode.value_changed.connect(_on_item_mode_changed)
+	# Custom world limits
+	var item_custom_limits_enabled := ItemBool.new()
+	item_custom_limits_enabled.text = "Custom world limits"
+	item_custom_limits_enabled.value = world_limits.is_custom_limits_enabled()
+	item_custom_limits_enabled.value_changed.connect(_on_item_mode_changed)
 
 	var is_disabled: bool = not world_limits.is_custom_limits_enabled()
 
@@ -37,18 +39,33 @@ func _ready() -> void:
 	item_bottom.value_changed.connect(_on_item_bottom_changed)
 
 	world_limits.mode_changed.connect(_on_custom_limits_toggled.bind(
-			item_mode, item_left, item_top, item_right, item_bottom
+			item_custom_limits_enabled,
+			item_left, item_top, item_right, item_bottom
 	))
 	world_limits.current_limits_changed.connect(_on_limits_changed.bind(
 			item_left, item_top, item_right, item_bottom
 	))
 
-	# Setup game settings
-	var game_settings_node := %GameSettingsCategory as ItemVoidNode
-	game_settings_node.item.child_items = [
-		item_mode, item_left, item_right, item_top, item_bottom
+	# World limits base node
+	var world_limits_node := %WorldLimits as ItemVoidNode
+	world_limits_node.item.child_items = [
+			item_custom_limits_enabled,
+			item_left,
+			item_right,
+			item_top,
+			item_bottom,
 	]
-	game_settings_node.refresh()
+	world_limits_node.refresh()
+
+	# Background color
+	var item_background_color := (%BackgroundColor as ItemColorNode).item
+	item_background_color.value = world.background_color
+	item_background_color.value_changed.connect(
+			_on_item_background_color_changed
+	)
+	world.background_color_changed.connect(
+			_on_background_color_changed.bind(item_background_color)
+	)
 
 	closed.connect(navigator.close_interface)
 
@@ -146,3 +163,17 @@ func _on_limits_changed(
 	_set_setting_no_signal(
 			item_bottom, _on_item_bottom_changed, limits.limit_bottom()
 	)
+
+
+func _on_item_background_color_changed(new_value: Color) -> void:
+	_apply_undo_redo_property(
+			"Change background color",
+			project.game.world,
+			&"background_color",
+			project.game.world.background_color,
+			new_value
+	)
+
+
+func _on_background_color_changed(color: Color, item: ItemColor) -> void:
+	_set_setting_no_signal(item, _on_item_background_color_changed, color)

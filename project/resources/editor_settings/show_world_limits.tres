@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="ItemBool" uid="uid://bqi0kaahyp1ue" format=3]
+[gd_resource type="Resource" script_class="ItemBool" format=3 uid="uid://bqi0kaahyp1ue"]
 
 [ext_resource type="Script" uid="uid://dvo2mdraodovy" path="res://source/utils/property_tree/items/property_tree_item.gd" id="1_pti"]
 [ext_resource type="Script" uid="uid://dmvvf6byo3wpw" path="res://source/utils/property_tree/items/item_bool.gd" id="2_ibool"]
@@ -8,6 +8,6 @@
 script = ExtResource("2_ibool")
 value = true
 child_items_on = Array[int]([0])
-text = "Show on world map"
+text = "Draw world limits"
 child_items = Array[ExtResource("1_pti")]([ExtResource("3_color")])
 metadata/_custom_type_script = "uid://dmvvf6byo3wpw"

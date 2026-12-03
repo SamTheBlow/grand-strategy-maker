@@ -215,7 +215,7 @@ item_8/id = 8
 
 [node name="Edit" type="PopupMenu" parent="EditorBase/UILayer/TopBar/MenuBar" unique_id=1564193863]
 theme_override_constants/v_separation = 12
-item_count = 15
+item_count = 14
 item_0/text = "Project Info"
 item_0/id = 0
 item_1/text = "RNG"
@@ -234,18 +234,16 @@ item_7/text = "Turn System"
 item_7/id = 7
 item_8/id = 8
 item_8/separator = true
-item_9/text = "World Limits"
+item_9/text = "World Settings"
 item_9/id = 9
-item_10/text = "Background Color"
+item_10/text = "Decorations"
 item_10/id = 10
-item_11/text = "Decorations"
+item_11/text = "Provinces"
 item_11/id = 11
-item_12/text = "Provinces"
+item_12/text = "Armies"
 item_12/id = 12
-item_13/text = "Armies"
+item_13/text = "Buildings"
 item_13/id = 13
-item_14/text = "Buildings"
-item_14/id = 14
 
 [node name="PlaytestButton" type="Button" parent="EditorBase/UILayer/TopBar" unique_id=423892679]
 custom_minimum_size = Vector2(32, 32)

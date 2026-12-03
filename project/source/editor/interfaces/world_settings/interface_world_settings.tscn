@@ -1,9 +1,11 @@
 [gd_scene format=3 uid="uid://cyspbdausxgwr"]
 
 [ext_resource type="PackedScene" uid="uid://cintikjibl1vr" path="res://source/utils/property_tree/nodes/item_void.tscn" id="1_2hi7y"]
-[ext_resource type="Script" uid="uid://cryqgojuc1031" path="res://source/editor/interfaces/world_limits/interface_world_limits.gd" id="1_dr3ch"]
+[ext_resource type="Script" uid="uid://cryqgojuc1031" path="res://source/editor/interfaces/world_settings/interface_world_settings.gd" id="1_dr3ch"]
 [ext_resource type="Script" uid="uid://dvo2mdraodovy" path="res://source/utils/property_tree/items/property_tree_item.gd" id="5_6ocqx"]
-[ext_resource type="Resource" path="res://resources/editor_settings/show_world_limits.tres" id="6_swl"]
+[ext_resource type="Script" uid="uid://b51eyg5h0a7ey" path="res://source/utils/property_tree/items/item_color.gd" id="6_cmjr5"]
+[ext_resource type="Resource" uid="uid://bqi0kaahyp1ue" path="res://resources/editor_settings/show_world_limits.tres" id="6_swl"]
+[ext_resource type="PackedScene" uid="uid://bm83m86biyiv2" path="res://source/utils/property_tree/nodes/item_color.tscn" id="7_cmjr5"]
 
 [sub_resource type="Resource" id="Resource_l27iq"]
 script = ExtResource("5_6ocqx")
@@ -13,10 +15,16 @@ metadata/_custom_type_script = "uid://dvo2mdraodovy"
 
 [sub_resource type="Resource" id="Resource_uxdl1"]
 script = ExtResource("5_6ocqx")
-text = "Game settings:"
+text = "World limits"
 metadata/_custom_type_script = "uid://dvo2mdraodovy"
 
-[node name="InterfaceWorldLimits" type="Control" unique_id=192447935]
+[sub_resource type="Resource" id="Resource_cmjr5"]
+script = ExtResource("6_cmjr5")
+is_transparency_enabled = false
+text = "Background color"
+metadata/_custom_type_script = "uid://b51eyg5h0a7ey"
+
+[node name="InterfaceWorldSettings" type="Control" unique_id=192447935]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -36,7 +44,7 @@ theme_override_constants/separation = 16
 
 [node name="RichTextLabel" type="RichTextLabel" parent="VBoxContainer" unique_id=1816186271]
 layout_mode = 2
-text = "The world limits determine the camera's limits, in other words, how far the camera can go on each side."
+text = "Settings that determine how the world looks visually."
 fit_content = true
 
 [node name="EditorSettingsCategory" parent="VBoxContainer" unique_id=1353435742 instance=ExtResource("1_2hi7y")]
@@ -44,7 +52,12 @@ unique_name_in_owner = true
 layout_mode = 2
 item = SubResource("Resource_l27iq")
 
-[node name="GameSettingsCategory" parent="VBoxContainer" unique_id=582905031 instance=ExtResource("1_2hi7y")]
+[node name="WorldLimits" parent="VBoxContainer" unique_id=582905031 instance=ExtResource("1_2hi7y")]
 unique_name_in_owner = true
 layout_mode = 2
 item = SubResource("Resource_uxdl1")
+
+[node name="BackgroundColor" parent="VBoxContainer" unique_id=1313561433 instance=ExtResource("7_cmjr5")]
+unique_name_in_owner = true
+layout_mode = 2
+item = SubResource("Resource_cmjr5")

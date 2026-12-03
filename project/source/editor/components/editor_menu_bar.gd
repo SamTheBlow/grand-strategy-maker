@@ -37,12 +37,11 @@ const _EDIT_TAB_COUNTRIES_ID: int = 4
 const _EDIT_TAB_DIPLOMACY_ID: int = 5
 const _EDIT_TAB_PLAYERS_ID: int = 6
 const _EDIT_TAB_TURN_SYSTEM_ID: int = 7
-const _EDIT_TAB_WORLD_LIMITS_ID: int = 9
-const _EDIT_TAB_BACKGROUND_COLOR_ID: int = 10
-const _EDIT_TAB_DECORATIONS_ID: int = 11
-const _EDIT_TAB_PROVINCES_ID: int = 12
-const _EDIT_TAB_ARMIES_ID: int = 13
-const _EDIT_TAB_BUILDINGS_ID: int = 14
+const _EDIT_TAB_WORLD_SETTINGS_ID: int = 9
+const _EDIT_TAB_DECORATIONS_ID: int = 10
+const _EDIT_TAB_PROVINCES_ID: int = 11
+const _EDIT_TAB_ARMIES_ID: int = 12
+const _EDIT_TAB_BUILDINGS_ID: int = 13
 
 @export var _editor_tab: PopupMenu
 @export var _project_tab: PopupMenu
@@ -150,12 +149,9 @@ func _on_edit_tab_id_pressed(id: int) -> void:
 		_EDIT_TAB_TURN_SYSTEM_ID:
 			# "Turn System"
 			interface_type = InterfaceNavigator.Type.TURN_SYSTEM
-		_EDIT_TAB_WORLD_LIMITS_ID:
-			# "World Limits"
-			interface_type = InterfaceNavigator.Type.WORLD_LIMITS
-		_EDIT_TAB_BACKGROUND_COLOR_ID:
-			# "Background Color"
-			interface_type = InterfaceNavigator.Type.BACKGROUND_COLOR
+		_EDIT_TAB_WORLD_SETTINGS_ID:
+			# "World Settings"
+			interface_type = InterfaceNavigator.Type.WORLD_SETTINGS
 		_EDIT_TAB_DECORATIONS_ID:
 			# "Decorations"
 			interface_type = InterfaceNavigator.Type.DECORATION_LIST
