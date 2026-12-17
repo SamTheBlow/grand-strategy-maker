@@ -25,10 +25,11 @@ func _ready() -> void:
 
 
 func _unhandled_input(event: InputEvent) -> void:
-	if event.is_action_pressed(&"ui_undo"):
+	# Exact match prevents Ctrl+Shift+Z from also matching the ui_undo action.
+	if event.is_action_pressed(&"ui_undo", false, true):
 		_undo_redo.undo()
 		get_viewport().set_input_as_handled()
-	elif event.is_action_pressed(&"ui_redo"):
+	elif event.is_action_pressed(&"ui_redo", false, true):
 		_undo_redo.redo()
 		get_viewport().set_input_as_handled()
 
