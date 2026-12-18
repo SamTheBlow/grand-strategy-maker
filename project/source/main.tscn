@@ -10,7 +10,6 @@
 [ext_resource type="Script" uid="uid://f5af8xum3u0l" path="res://source/networking/client_auth.gd" id="6_414lx"]
 [ext_resource type="Script" uid="uid://c46cr4v8cposh" path="res://source/networking/network_data_sync.gd" id="7_gmsm"]
 [ext_resource type="Resource" uid="uid://duagnun0t7v57" path="res://resources/network_sync_data.tres" id="8_d5d55"]
-[ext_resource type="Script" uid="uid://0cosj4ufx6eo" path="res://source/utils/node/window_mode_input.gd" id="9_wm"]
 
 [node name="Main" type="Node" unique_id=513245806]
 script = ExtResource("1_32ieg")
@@ -18,10 +17,6 @@ main_menu_scene = ExtResource("4_sn8ov")
 play_menu_scene = ExtResource("3_sb5ma")
 game_scene = ExtResource("3_hbhxv")
 editor_scene = ExtResource("5_c0r5p")
-
-[node name="WindowMode" type="Node" parent="." unique_id=420005214]
-script = ExtResource("9_wm")
-action_name = &"toggle_fullscreen"
 
 [node name="Players" type="Node" parent="." unique_id=1384331104]
 script = ExtResource("4_w8utn")
