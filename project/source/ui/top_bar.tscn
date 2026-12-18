@@ -121,9 +121,9 @@ layout_mode = 2
 [node name="ColorRect" type="ColorRect" parent="HBoxContainer/Money/HBoxContainer/Icon/MarginContainer/Control" unique_id=1727454118]
 layout_mode = 1
 anchors_preset = -1
-anchor_top = 0.0657895
+anchor_top = 0.065789476
 anchor_right = 1.0
-anchor_bottom = 0.934211
+anchor_bottom = 0.93421054
 script = ExtResource("2_wy4xe")
 
 [node name="DollarSign" type="Label" parent="HBoxContainer/Money/HBoxContainer/Icon/MarginContainer/Control" unique_id=41814565]

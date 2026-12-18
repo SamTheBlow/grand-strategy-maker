@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="OutlineSettings" load_steps=2 format=3 uid="uid://clsansdbiopc6"]
+[gd_resource type="Resource" script_class="OutlineSettings" format=3 uid="uid://clsansdbiopc6"]
 
 [ext_resource type="Script" uid="uid://l0krfwewvqht" path="res://source/provinces/visuals/outline_settings.gd" id="1_ujick"]
 
@@ -6,4 +6,3 @@
 script = ExtResource("1_ujick")
 is_outline_enabled = false
 outline_color = Color(0.501961, 0.501961, 0.501961, 1)
-outline_width = 10.0

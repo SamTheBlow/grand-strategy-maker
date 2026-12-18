@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://pns3cw110b6w"]
 
 [ext_resource type="Script" uid="uid://dj6yk7vw3e3r1" path="res://source/editor/interfaces/countries/interface_country_list.gd" id="1_172jq"]
+[ext_resource type="PackedScene" uid="uid://ctqnl5t5vkdm" path="res://source/editor/interfaces/components/component_section.tscn" id="2_cs"]
 [ext_resource type="StyleBox" uid="uid://bmln1elnj0h8" path="res://resources/style_blueish.tres" id="4_7s6pu"]
 [ext_resource type="PackedScene" uid="uid://de5y20lysfce8" path="res://source/ui/countries/country_list/country_list.tscn" id="5_o3ftt"]
-[ext_resource type="PackedScene" uid="uid://ctqnl5t5vkdm" path="res://source/editor/interfaces/components/component_section.tscn" id="2_cs"]
 
 [node name="InterfaceCountryList" type="Control" unique_id=180020418]
 layout_mode = 3
@@ -31,14 +31,18 @@ fit_content = true
 [node name="Tabs" type="TabContainer" parent="VBoxContainer" unique_id=999001]
 layout_mode = 2
 size_flags_vertical = 3
+current_tab = 0
 
 [node name="List" type="MarginContainer" parent="VBoxContainer/Tabs" unique_id=999002]
+layout_mode = 2
 theme_override_constants/margin_left = 16
 theme_override_constants/margin_top = 16
 theme_override_constants/margin_right = 16
 theme_override_constants/margin_bottom = 16
+metadata/_tab_index = 0
 
 [node name="Content" type="VBoxContainer" parent="VBoxContainer/Tabs/List" unique_id=999003]
+layout_mode = 2
 theme_override_constants/separation = 16
 
 [node name="ButtonSection" type="Control" parent="VBoxContainer/Tabs/List/Content" unique_id=421927637]
@@ -63,12 +67,16 @@ unique_name_in_owner = true
 layout_mode = 2
 
 [node name="Components" type="MarginContainer" parent="VBoxContainer/Tabs" unique_id=999004]
+visible = false
+layout_mode = 2
 theme_override_constants/margin_left = 16
 theme_override_constants/margin_top = 16
 theme_override_constants/margin_right = 16
 theme_override_constants/margin_bottom = 16
+metadata/_tab_index = 1
 
-[node name="ComponentSection" parent="VBoxContainer/Tabs/Components" instance=ExtResource("2_cs")]
+[node name="ComponentSection" parent="VBoxContainer/Tabs/Components" unique_id=1073935576 instance=ExtResource("2_cs")]
 unique_name_in_owner = true
+layout_mode = 2
 
 [connection signal="pressed" from="VBoxContainer/Tabs/List/Content/ButtonSection/AddButton" to="." method="_on_add_button_pressed"]

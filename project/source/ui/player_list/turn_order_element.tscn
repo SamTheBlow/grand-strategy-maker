@@ -10,11 +10,12 @@
 [ext_resource type="Texture2D" uid="uid://c4um15dj3d267" path="res://assets/confirm_button_256.png" id="8_tsu5i"]
 
 [node name="TurnOrderElement" type="Control" unique_id=1065431180]
-clip_contents = true
 custom_minimum_size = Vector2(0, 23)
+clip_contents = true
 layout_mode = 3
 anchors_preset = 10
 anchor_right = 1.0
+offset_bottom = 23.0
 grow_horizontal = 2
 script = ExtResource("1_qvjuk")
 username_color_human = Color(1, 1, 1, 1)
@@ -93,6 +94,7 @@ anchors_preset = 11
 anchor_left = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = -32.0
 grow_horizontal = 0
 grow_vertical = 2
 mouse_filter = 1
@@ -110,6 +112,7 @@ stretch_mode = 5
 
 [node name="CircleButtons" type="Control" parent="." unique_id=1146459015 node_paths=PackedStringArray("_visibility_container")]
 unique_name_in_owner = true
+visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -148,8 +151,9 @@ stretch_mode = 5
 [node name="RenameButton" type="TextureButton" parent="CircleButtons" unique_id=53118604]
 unique_name_in_owner = true
 layout_mode = 0
-offset_left = 1152.0
+offset_left = 1129.0
 offset_right = 1152.0
+offset_bottom = 23.0
 size_flags_stretch_ratio = 0.1
 texture_normal = ExtResource("7_osjbb")
 texture_click_mask = ExtResource("5_83le2")

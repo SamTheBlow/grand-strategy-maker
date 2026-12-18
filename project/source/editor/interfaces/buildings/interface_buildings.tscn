@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dn67kha2v6jam"]
 
 [ext_resource type="Script" uid="uid://b1n4hyecu2spu" path="res://source/editor/interfaces/buildings/interface_buildings.gd" id="1_myekf"]
+[ext_resource type="PackedScene" uid="uid://ctqnl5t5vkdm" path="res://source/editor/interfaces/components/component_section.tscn" id="2_cs"]
 [ext_resource type="PackedScene" uid="uid://cintikjibl1vr" path="res://source/utils/property_tree/nodes/item_void.tscn" id="2_lulcg"]
 [ext_resource type="Script" uid="uid://dvo2mdraodovy" path="res://source/utils/property_tree/items/property_tree_item.gd" id="3_syr23"]
 [ext_resource type="Script" uid="uid://bdskbghw7wjty" path="res://source/utils/property_tree/items/item_texture.gd" id="4_oarw6"]
@@ -8,7 +9,6 @@
 [ext_resource type="Script" uid="uid://ck4addyc1ep24" path="res://source/utils/property_tree/items/item_int.gd" id="6_qkufn"]
 [ext_resource type="Script" uid="uid://dmvvf6byo3wpw" path="res://source/utils/property_tree/items/item_bool.gd" id="7_sbp2l"]
 [ext_resource type="Resource" uid="uid://baipjg4i5kso1" path="res://resources/editor_settings/show_buildings.tres" id="8_sb"]
-[ext_resource type="PackedScene" uid="uid://ctqnl5t5vkdm" path="res://source/editor/interfaces/components/component_section.tscn" id="2_cs"]
 
 [sub_resource type="Resource" id="Resource_4vwtr"]
 script = ExtResource("3_syr23")
@@ -92,14 +92,18 @@ fit_content = true
 [node name="Tabs" type="TabContainer" parent="VBoxContainer" unique_id=999001]
 layout_mode = 2
 size_flags_vertical = 3
+current_tab = 0
 
 [node name="Data" type="MarginContainer" parent="VBoxContainer/Tabs" unique_id=999002]
+layout_mode = 2
 theme_override_constants/margin_left = 16
 theme_override_constants/margin_top = 16
 theme_override_constants/margin_right = 16
 theme_override_constants/margin_bottom = 16
+metadata/_tab_index = 0
 
 [node name="Content" type="VBoxContainer" parent="VBoxContainer/Tabs/Data" unique_id=999003]
+layout_mode = 2
 theme_override_constants/separation = 16
 
 [node name="EditorSettings" parent="VBoxContainer/Tabs/Data/Content" unique_id=495427571 instance=ExtResource("2_lulcg")]
@@ -113,10 +117,14 @@ layout_mode = 2
 item = SubResource("Resource_settings")
 
 [node name="Components" type="MarginContainer" parent="VBoxContainer/Tabs" unique_id=999004]
+visible = false
+layout_mode = 2
 theme_override_constants/margin_left = 16
 theme_override_constants/margin_top = 16
 theme_override_constants/margin_right = 16
 theme_override_constants/margin_bottom = 16
+metadata/_tab_index = 1
 
-[node name="ComponentSection" parent="VBoxContainer/Tabs/Components" instance=ExtResource("2_cs")]
+[node name="ComponentSection" parent="VBoxContainer/Tabs/Components" unique_id=498098243 instance=ExtResource("2_cs")]
 unique_name_in_owner = true
+layout_mode = 2

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="DiplomacyPreset" load_steps=2 format=3 uid="uid://c8mdgpc7c41f5"]
+[gd_resource type="Resource" script_class="DiplomacyPreset" format=3 uid="uid://c8mdgpc7c41f5"]
 
 [ext_resource type="Script" uid="uid://ot7srhn20gck" path="res://source/diplomacy/presets/diplomacy_preset.gd" id="1_6b00h"]
 

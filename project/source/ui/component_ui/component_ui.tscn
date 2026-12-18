@@ -12,7 +12,7 @@
 [ext_resource type="Script" uid="uid://4c8wg2dv8jyb" path="res://source/ui/component_ui/income_money_label_update.gd" id="6_fxygr"]
 [ext_resource type="Script" uid="uid://baay036rblhtb" path="res://source/ui/diplomacy/relationship_preset_label_update.gd" id="7_txgoj"]
 
-[node name="ComponentUi" type="Control"]
+[node name="ComponentUi" type="Control" unique_id=2104249125]
 layout_mode = 3
 anchors_preset = 0
 mouse_filter = 2
@@ -21,7 +21,7 @@ line_top = -128.0
 line_bottom = 96.0
 line_length_x = 192.0
 
-[node name="Frame" type="Control" parent="."]
+[node name="Frame" type="Control" parent="." unique_id=1514787990]
 unique_name_in_owner = true
 anchors_preset = 0
 offset_left = -195.0
@@ -34,7 +34,7 @@ line_top = -128.0
 line_bottom = 96.0
 line_length_x = 192.0
 
-[node name="Control1" type="Control" parent="."]
+[node name="Control1" type="Control" parent="." unique_id=1858979956]
 visible = false
 anchors_preset = 0
 offset_left = -256.0
@@ -42,7 +42,7 @@ offset_top = -64.0
 offset_right = -128.0
 mouse_filter = 2
 
-[node name="MarginContainer2" type="MarginContainer" parent="Control1"]
+[node name="MarginContainer2" type="MarginContainer" parent="Control1" unique_id=1785736564]
 layout_mode = 1
 anchors_preset = -1
 anchor_top = 0.1
@@ -56,12 +56,12 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="ColorRect" type="ColorRect" parent="Control1/MarginContainer2"]
+[node name="ColorRect" type="ColorRect" parent="Control1/MarginContainer2" unique_id=1028229816]
 layout_mode = 2
 mouse_filter = 2
 color = Color(0, 0, 0, 1)
 
-[node name="MarginContainer" type="MarginContainer" parent="Control1"]
+[node name="MarginContainer" type="MarginContainer" parent="Control1" unique_id=1734598460]
 layout_mode = 1
 anchors_preset = -1
 anchor_top = 0.1
@@ -70,18 +70,18 @@ anchor_bottom = 0.9
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ColorRect" type="ColorRect" parent="Control1/MarginContainer"]
+[node name="ColorRect" type="ColorRect" parent="Control1/MarginContainer" unique_id=2141874209]
 layout_mode = 2
 mouse_filter = 2
 color = Color(0.501961, 0.501961, 0.501961, 1)
 
-[node name="BuildFortressButton" type="Button" parent="Control1/MarginContainer"]
+[node name="BuildFortressButton" type="Button" parent="Control1/MarginContainer" unique_id=1023194770]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Build Fortress"
 script = ExtResource("2_bi4y4")
 
-[node name="Control2" type="Control" parent="."]
+[node name="Control2" type="Control" parent="." unique_id=1095196059]
 visible = false
 anchors_preset = 0
 offset_left = -256.0
@@ -89,7 +89,7 @@ offset_right = -128.0
 offset_bottom = 64.0
 mouse_filter = 2
 
-[node name="MarginContainer2" type="MarginContainer" parent="Control2"]
+[node name="MarginContainer2" type="MarginContainer" parent="Control2" unique_id=730527012]
 layout_mode = 1
 anchors_preset = -1
 anchor_top = 0.1
@@ -103,12 +103,12 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="ColorRect" type="ColorRect" parent="Control2/MarginContainer2"]
+[node name="ColorRect" type="ColorRect" parent="Control2/MarginContainer2" unique_id=728449666]
 layout_mode = 2
 mouse_filter = 2
 color = Color(0, 0, 0, 1)
 
-[node name="MarginContainer" type="MarginContainer" parent="Control2"]
+[node name="MarginContainer" type="MarginContainer" parent="Control2" unique_id=79286117]
 layout_mode = 1
 anchors_preset = -1
 anchor_top = 0.1
@@ -117,25 +117,25 @@ anchor_bottom = 0.9
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ColorRect" type="ColorRect" parent="Control2/MarginContainer"]
+[node name="ColorRect" type="ColorRect" parent="Control2/MarginContainer" unique_id=1678020666]
 layout_mode = 2
 mouse_filter = 2
 color = Color(0.501961, 0.501961, 0.501961, 1)
 
-[node name="RecruitButton" type="Button" parent="Control2/MarginContainer"]
+[node name="RecruitButton" type="Button" parent="Control2/MarginContainer" unique_id=1802866904]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Recruit"
 script = ExtResource("3_5wcn6")
 
-[node name="Control3" type="Control" parent="."]
+[node name="Control3" type="Control" parent="." unique_id=1595780346]
 anchors_preset = 0
 offset_left = 128.0
 offset_top = -64.0
 offset_right = 256.0
 mouse_filter = 2
 
-[node name="MarginContainer2" type="MarginContainer" parent="Control3"]
+[node name="MarginContainer2" type="MarginContainer" parent="Control3" unique_id=80460963]
 layout_mode = 1
 anchors_preset = -1
 anchor_top = 0.1
@@ -145,12 +145,12 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="ColorRect" type="ColorRect" parent="Control3/MarginContainer2"]
+[node name="ColorRect" type="ColorRect" parent="Control3/MarginContainer2" unique_id=778370823]
 layout_mode = 2
 mouse_filter = 2
 color = Color(0.25098, 0.25098, 0.25098, 1)
 
-[node name="MarginContainer" type="MarginContainer" parent="Control3"]
+[node name="MarginContainer" type="MarginContainer" parent="Control3" unique_id=1023558718]
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 1.0
@@ -161,17 +161,17 @@ offset_right = -8.0
 offset_bottom = -8.0
 mouse_filter = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Control3/MarginContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Control3/MarginContainer" unique_id=1220271648]
 layout_mode = 2
 mouse_filter = 2
 
-[node name="Control" type="Control" parent="Control3/MarginContainer/HBoxContainer"]
+[node name="Control" type="Control" parent="Control3/MarginContainer/HBoxContainer" unique_id=1875621519]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.25
 mouse_filter = 2
 
-[node name="ColorRect" type="ColorRect" parent="Control3/MarginContainer/HBoxContainer/Control"]
+[node name="ColorRect" type="ColorRect" parent="Control3/MarginContainer/HBoxContainer/Control" unique_id=762038722]
 layout_mode = 1
 anchors_preset = -1
 anchor_top = 0.22916667
@@ -182,7 +182,7 @@ grow_vertical = 2
 mouse_filter = 2
 script = ExtResource("2_gn6af")
 
-[node name="Label" type="Label" parent="Control3/MarginContainer/HBoxContainer/Control"]
+[node name="Label" type="Label" parent="Control3/MarginContainer/HBoxContainer/Control" unique_id=1113847264]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -194,19 +194,19 @@ text = "P"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Spacing" type="Control" parent="Control3/MarginContainer/HBoxContainer"]
+[node name="Spacing" type="Control" parent="Control3/MarginContainer/HBoxContainer" unique_id=1461919898]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.05
 mouse_filter = 2
 
-[node name="Text" type="Control" parent="Control3/MarginContainer/HBoxContainer"]
+[node name="Text" type="Control" parent="Control3/MarginContainer/HBoxContainer" unique_id=412834695]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.7
 mouse_filter = 2
 
-[node name="PopulationLabel" type="Label" parent="Control3/MarginContainer/HBoxContainer/Text"]
+[node name="PopulationLabel" type="Label" parent="Control3/MarginContainer/HBoxContainer/Text" unique_id=556055107]
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 1.0
@@ -215,19 +215,19 @@ text = "420691337"
 vertical_alignment = 1
 clip_text = true
 
-[node name="PopulationSizeLabelUpdate" type="Node" parent="Control3/MarginContainer/HBoxContainer/Text/PopulationLabel" node_paths=PackedStringArray("label")]
+[node name="PopulationSizeLabelUpdate" type="Node" parent="Control3/MarginContainer/HBoxContainer/Text/PopulationLabel" unique_id=1968871800 node_paths=PackedStringArray("label")]
 unique_name_in_owner = true
 script = ExtResource("5_ksixc")
 label = NodePath("..")
 
-[node name="Control4" type="Control" parent="."]
+[node name="Control4" type="Control" parent="." unique_id=1196235588]
 anchors_preset = 0
 offset_left = 128.0
 offset_right = 256.0
 offset_bottom = 64.0
 mouse_filter = 2
 
-[node name="MarginContainer2" type="MarginContainer" parent="Control4"]
+[node name="MarginContainer2" type="MarginContainer" parent="Control4" unique_id=567261345]
 layout_mode = 1
 anchors_preset = -1
 anchor_top = 0.1
@@ -237,12 +237,12 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="ColorRect" type="ColorRect" parent="Control4/MarginContainer2"]
+[node name="ColorRect" type="ColorRect" parent="Control4/MarginContainer2" unique_id=738334881]
 layout_mode = 2
 mouse_filter = 2
 color = Color(0.25098, 0.25098, 0.25098, 1)
 
-[node name="MarginContainer" type="MarginContainer" parent="Control4"]
+[node name="MarginContainer" type="MarginContainer" parent="Control4" unique_id=607224242]
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 1.0
@@ -253,17 +253,17 @@ offset_right = -8.0
 offset_bottom = -8.0
 mouse_filter = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Control4/MarginContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Control4/MarginContainer" unique_id=492497915]
 layout_mode = 2
 mouse_filter = 2
 
-[node name="Control" type="Control" parent="Control4/MarginContainer/HBoxContainer"]
+[node name="Control" type="Control" parent="Control4/MarginContainer/HBoxContainer" unique_id=1012947029]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.25
 mouse_filter = 2
 
-[node name="ColorRect" type="ColorRect" parent="Control4/MarginContainer/HBoxContainer/Control"]
+[node name="ColorRect" type="ColorRect" parent="Control4/MarginContainer/HBoxContainer/Control" unique_id=331973224]
 layout_mode = 1
 anchors_preset = -1
 anchor_top = 0.22916667
@@ -274,7 +274,7 @@ grow_vertical = 2
 mouse_filter = 2
 script = ExtResource("2_gn6af")
 
-[node name="Label" type="Label" parent="Control4/MarginContainer/HBoxContainer/Control"]
+[node name="Label" type="Label" parent="Control4/MarginContainer/HBoxContainer/Control" unique_id=619716379]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -286,19 +286,19 @@ text = "$"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Spacing" type="Control" parent="Control4/MarginContainer/HBoxContainer"]
+[node name="Spacing" type="Control" parent="Control4/MarginContainer/HBoxContainer" unique_id=1279293846]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.05
 mouse_filter = 2
 
-[node name="Text" type="Control" parent="Control4/MarginContainer/HBoxContainer"]
+[node name="Text" type="Control" parent="Control4/MarginContainer/HBoxContainer" unique_id=750398870]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.7
 mouse_filter = 2
 
-[node name="IncomeMoneyLabel" type="Label" parent="Control4/MarginContainer/HBoxContainer/Text"]
+[node name="IncomeMoneyLabel" type="Label" parent="Control4/MarginContainer/HBoxContainer/Text" unique_id=2033592677]
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 1.0
@@ -309,12 +309,12 @@ text = "69420"
 vertical_alignment = 1
 clip_text = true
 
-[node name="IncomeMoneyLabelUpdate" type="Node" parent="Control4/MarginContainer/HBoxContainer/Text/IncomeMoneyLabel" node_paths=PackedStringArray("label")]
+[node name="IncomeMoneyLabelUpdate" type="Node" parent="Control4/MarginContainer/HBoxContainer/Text/IncomeMoneyLabel" unique_id=1586525107 node_paths=PackedStringArray("label")]
 unique_name_in_owner = true
 script = ExtResource("6_fxygr")
 label = NodePath("..")
 
-[node name="Control5" type="Control" parent="."]
+[node name="Control5" type="Control" parent="." unique_id=1380970254]
 anchors_preset = 0
 offset_left = -64.0
 offset_top = -160.0
@@ -322,18 +322,18 @@ offset_right = 64.0
 offset_bottom = -96.0
 mouse_filter = 2
 
-[node name="CountryButton" parent="Control5" instance=ExtResource("2_inqyn")]
+[node name="CountryButton" parent="Control5" unique_id=1091131563 instance=ExtResource("2_inqyn")]
 unique_name_in_owner = true
 visible = false
 layout_mode = 1
 has_black_outline = true
 
-[node name="CountryButtonProvinceUpdate" type="Node" parent="Control5/CountryButton" node_paths=PackedStringArray("country_button")]
+[node name="CountryButtonProvinceUpdate" type="Node" parent="Control5/CountryButton" unique_id=458545045 node_paths=PackedStringArray("country_button")]
 unique_name_in_owner = true
 script = ExtResource("6_c2q6e")
 country_button = NodePath("..")
 
-[node name="RelationshipRoot" type="Control" parent="."]
+[node name="RelationshipRoot" type="Control" parent="." unique_id=883504785]
 unique_name_in_owner = true
 anchors_preset = 0
 offset_left = 128.0
@@ -342,7 +342,7 @@ offset_right = 128.0
 offset_bottom = -128.0
 mouse_filter = 2
 
-[node name="RelationshipLabel" type="Label" parent="RelationshipRoot"]
+[node name="RelationshipLabel" type="Label" parent="RelationshipRoot" unique_id=412838795]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -355,12 +355,12 @@ horizontal_alignment = 1
 vertical_alignment = 1
 script = ExtResource("4_na3lj")
 
-[node name="RelationshipPresetLabelUpdate" type="Node" parent="RelationshipRoot/RelationshipLabel" node_paths=PackedStringArray("label")]
+[node name="RelationshipPresetLabelUpdate" type="Node" parent="RelationshipRoot/RelationshipLabel" unique_id=1792020188 node_paths=PackedStringArray("label")]
 unique_name_in_owner = true
 script = ExtResource("7_txgoj")
 label = NodePath("..")
 
-[node name="ColorRect" type="ColorRect" parent="RelationshipRoot/RelationshipLabel"]
+[node name="ColorRect" type="ColorRect" parent="RelationshipRoot/RelationshipLabel" unique_id=578958553]
 show_behind_parent = true
 layout_mode = 1
 anchors_preset = -1

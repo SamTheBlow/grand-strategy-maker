@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://cintikjibl1vr" path="res://source/utils/property_tree/nodes/item_void.tscn" id="2_37j3i"]
 [ext_resource type="Script" uid="uid://dvo2mdraodovy" path="res://source/utils/property_tree/items/property_tree_item.gd" id="3_sl33c"]
 [ext_resource type="StyleBox" uid="uid://bmln1elnj0h8" path="res://resources/style_blueish.tres" id="4_168mm"]
-[ext_resource type="Resource" path="res://resources/editor_settings/show_decorations.tres" id="5_sd"]
+[ext_resource type="Resource" uid="uid://b2ktv3qtliscp" path="res://resources/editor_settings/show_decorations.tres" id="5_sd"]
 
 [sub_resource type="Resource" id="Resource_ub84e"]
 script = ExtResource("3_sl33c")

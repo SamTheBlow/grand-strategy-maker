@@ -26,5 +26,6 @@ layout_mode = 2
 text = "Diplomacy settings determine how country relationships affect gameplay."
 fit_content = true
 
-[node name="ComponentSection" parent="VBoxContainer" instance=ExtResource("2_cs")]
+[node name="ComponentSection" parent="VBoxContainer" unique_id=1289516520 instance=ExtResource("2_cs")]
 unique_name_in_owner = true
+layout_mode = 2

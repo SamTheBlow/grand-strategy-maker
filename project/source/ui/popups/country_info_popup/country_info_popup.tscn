@@ -13,8 +13,6 @@ grow_vertical = 2
 size_flags_horizontal = 3
 theme_override_constants/separation = 16
 script = ExtResource("1_lgeaj")
-_country_and_relationship_scene = ExtResource("2_a2cvv")
-_country_relationship_scene = ExtResource("3_eiu3u")
 
 [node name="IconAndName" type="Control" parent="." unique_id=1950615544]
 custom_minimum_size = Vector2(0, 96)

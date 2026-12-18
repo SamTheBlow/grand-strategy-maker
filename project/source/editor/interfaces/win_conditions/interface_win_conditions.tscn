@@ -26,5 +26,6 @@ layout_mode = 2
 text = "Win conditions define how and when the game ends."
 fit_content = true
 
-[node name="ComponentSection" parent="VBoxContainer" instance=ExtResource("2_cs")]
+[node name="ComponentSection" parent="VBoxContainer" unique_id=1230530196 instance=ExtResource("2_cs")]
 unique_name_in_owner = true
+layout_mode = 2

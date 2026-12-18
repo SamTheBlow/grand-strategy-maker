@@ -9,11 +9,12 @@
 [ext_resource type="Texture2D" uid="uid://c4um15dj3d267" path="res://assets/confirm_button_256.png" id="7_6ekdo"]
 
 [node name="PlayerListElement" type="Control" unique_id=623443018]
-clip_contents = true
 custom_minimum_size = Vector2(0, 23)
+clip_contents = true
 layout_mode = 3
 anchors_preset = 10
 anchor_right = 1.0
+offset_bottom = 23.0
 grow_horizontal = 2
 script = ExtResource("1_q6tiq")
 username_color_human = Color(1, 1, 1, 1)
@@ -83,6 +84,7 @@ anchors_preset = 11
 anchor_left = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = -32.0
 grow_horizontal = 0
 grow_vertical = 2
 mouse_filter = 1
@@ -115,8 +117,9 @@ is_right_to_left = true
 [node name="RemoveButton" type="TextureButton" parent="CircleButtons" unique_id=1565990422]
 unique_name_in_owner = true
 layout_mode = 0
-offset_left = 1152.0
+offset_left = 1129.0
 offset_right = 1152.0
+offset_bottom = 23.0
 size_flags_stretch_ratio = 0.1
 texture_normal = ExtResource("5_lr6yf")
 texture_click_mask = ExtResource("3_58ie7")
@@ -126,8 +129,9 @@ stretch_mode = 5
 [node name="RenameButton" type="TextureButton" parent="CircleButtons" unique_id=618757732]
 unique_name_in_owner = true
 layout_mode = 0
-offset_left = 1150.0
-offset_right = 1150.0
+offset_left = 1104.0
+offset_right = 1127.0
+offset_bottom = 23.0
 size_flags_stretch_ratio = 0.1
 texture_normal = ExtResource("6_pcq7h")
 texture_click_mask = ExtResource("3_58ie7")

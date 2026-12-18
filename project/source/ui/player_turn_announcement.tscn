@@ -86,6 +86,4 @@ layout_mode = 2
 mouse_filter = 2
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1591203702]
-libraries = {
-"": SubResource("AnimationLibrary_2ybpj")
-}
+libraries/ = SubResource("AnimationLibrary_2ybpj")

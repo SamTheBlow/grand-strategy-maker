@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="ImportedTextures" load_steps=2 format=3 uid="uid://cc4p22tibbgcx"]
+[gd_resource type="Resource" script_class="ImportedTextures" format=3 uid="uid://cc4p22tibbgcx"]
 
 [ext_resource type="Script" uid="uid://d0bjevxay2g2k" path="res://source/file_management/imported_textures.gd" id="1_cak3v"]
 

@@ -4,6 +4,7 @@
 [ext_resource type="StyleBox" uid="uid://bmln1elnj0h8" path="res://resources/style_blueish.tres" id="1_pseub"]
 
 [node name="PauseMenu" type="Control" unique_id=277748972]
+visible = false
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0

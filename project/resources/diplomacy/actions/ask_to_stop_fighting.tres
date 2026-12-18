@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="DiplomacyActionDefinition" load_steps=2 format=3 uid="uid://dvdfnj3lic55"]
+[gd_resource type="Resource" script_class="DiplomacyActionDefinition" format=3 uid="uid://dvdfnj3lic55"]
 
 [ext_resource type="Script" uid="uid://juaxjlpyefo7" path="res://source/diplomacy/actions/diplomacy_action_definition.gd" id="1_pcnq2"]
 

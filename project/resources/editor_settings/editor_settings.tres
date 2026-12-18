@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="AppEditorSettings" uid="uid://b2m0fx1h65y72" format=3]
+[gd_resource type="Resource" script_class="AppEditorSettings" format=3 uid="uid://b2m0fx1h65y72"]
 
 [ext_resource type="Script" uid="uid://e70irgpv1usl" path="res://source/editor/settings/editor_settings.gd" id="1_settings"]
 [ext_resource type="Resource" uid="uid://bqi0kaahyp1ue" path="res://resources/editor_settings/show_world_limits.tres" id="2_showlimits"]
