@@ -90,7 +90,8 @@ func _delete() -> void:
 			province,
 			undo_redo,
 			project.game.world.armies,
-			project.game.world.armies_in_each_province
+			project.game.world.armies_in_each_province,
+			project.game.countries
 	)
 
 

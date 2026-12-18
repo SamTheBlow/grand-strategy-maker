@@ -56,7 +56,8 @@ func undo_redo_remove(
 		province: Province,
 		undo_redo: UndoRedoResource,
 		armies: Armies,
-		armies_in_each_province: ArmiesInEachProvince
+		armies_in_each_province: ArmiesInEachProvince,
+		countries: Countries
 ) -> void:
 	# Save this province's armies and their positions
 	var armies_with_positions: Array[ArmyWithPositions] = (
@@ -66,6 +67,19 @@ func undo_redo_remove(
 					armies_in_each_province
 			)
 	)
+
+	# Save the auto-arrows that use this province, for every country.
+	# See also: [AutoArrowProvinceCleanup]
+	var auto_arrows_per_country: Dictionary[int, Array] = {}
+	for country in countries.list:
+		for auto_arrow in country.auto_arrows.list():
+			if (
+					auto_arrow.source_province_id() == province.id
+					or auto_arrow.destination_province_id() == province.id
+			):
+				if not auto_arrows_per_country.has(country.id):
+					auto_arrows_per_country[country.id] = []
+				auto_arrows_per_country[country.id].append(auto_arrow)
 
 	undo_redo.create_action("Delete province")
 	undo_redo.add_do_method(remove.bind(province.id))
@@ -89,7 +103,25 @@ func undo_redo_remove(
 			armies_with_positions, armies_in_each_province
 	))
 
+	# Ensure the province's auto-arrows are restored on undo
+	undo_redo.add_undo_method(_restore_auto_arrows.bind(
+			auto_arrows_per_country, countries
+	))
+
 	undo_redo.commit_action()
+
+
+## Restores the auto-arrows that use each given province id.
+## Used to bring back the arrows that were removed along with a province.
+func _restore_auto_arrows(
+		auto_arrows_per_country: Dictionary[int, Array], countries: Countries
+) -> void:
+	for country_id in auto_arrows_per_country:
+		var country: Country = countries.map.get(country_id)
+		if country == null:
+			continue
+		for auto_arrow: AutoArrow in auto_arrows_per_country[country_id]:
+			country.auto_arrows.add(auto_arrow)
 
 
 ## Removes all provinces in this list.
